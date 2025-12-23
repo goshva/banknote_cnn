@@ -1,0 +1,6 @@
+venv
+.env 
+moneyTracker/
+__pycache__/
+*.jpg
+data/
